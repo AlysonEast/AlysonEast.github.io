@@ -352,9 +352,10 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
   letter-spacing: -0.02em; margin: 0 0 .6rem;
 }
 .subhero .role { max-width: 60ch; margin-bottom: 0; }
+/* banner images sit outside .wrap and run edge to edge */
 .subhero-img {
-  width: 100%; aspect-ratio: 21 / 9; object-fit: cover;
-  border-radius: 3px; margin-top: 28px; background: var(--paper-deep);
+  width: 100%; aspect-ratio: 21 / 9; max-height: 68vh; object-fit: cover;
+  margin-top: 28px; background: var(--paper-deep);
 }
 
 /* prose wrapper */
@@ -380,6 +381,8 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
 .pub-inline { list-style: none; margin: 0; padding: 0; }
 .pub-inline li { padding: 12px 0; border-bottom: 1px solid var(--line); max-width: 82ch; }
 .pub-inline li:last-child { border-bottom: 0; }
+/* live Altmetric + Dimensions badges under an inline publication */
+.pub-badges { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin-top: 8px; }
 
 /* collaborators / facts aside */
 .facts { list-style: none; margin: 0; padding: 0; max-width: var(--measure); }

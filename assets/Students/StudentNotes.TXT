@@ -23,7 +23,9 @@ University. Same imaging protocol and standards as Leah. Coauthor on 1 publicati
 
 Nicole McAdam: (2026) University of Maine undergraduate. Beetle morphometric
 annotation and methods documentation; first exposure to the command line and
-Python. Helped establish the large red oak common garden experiment.
+Python. Helped establish the large red oak common garden experiment. Accepted a job
+beginning January 2027 with Maine Conservation Corps doing forestry-related
+outreach and maintenance.
 
 Kaitlyn Washburn: (2026-present) University of Maine undergraduate. Same beetle
 morphometric annotation and documentation work as Nicole. Helps maintain the common
@@ -36,7 +38,8 @@ morphometric annotation and documentation work as Nicole.
 University of Maine. 2024-present.
 
 Sarah McCullough: (2025) GIS projects and tree crown annotation. Wrote a blog post
-reviewing the tree crown literature. Went on to graduate school in Ottawa, Canada.
+reviewing the tree crown literature. Now a graduate student at uOttawa (University of Ottawa) studying glacial
+isostatic adjustment.
 https://www.linkedin.com/in/sarah-mccullough-3491172b3/
 
 Aaron Loud: (2024) GIS projects and tree crown annotation.
